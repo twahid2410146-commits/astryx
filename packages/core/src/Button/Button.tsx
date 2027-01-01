@@ -1063,6 +1063,7 @@ export function Button({
           // button's own `::before` (the touch press) and `::after` (a
           // caller's decoration) stay as they are.
           hasHitArea && touchHitAreaStyles.band,
+          hasHitArea && touchHitAreaStyles.contained,
           isLoadingState &&
             (delaySpinner
               ? loadingStyles.hiddenContentDelayed
